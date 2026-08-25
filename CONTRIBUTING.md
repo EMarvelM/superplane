@@ -92,3 +92,15 @@ When `make dev.server` reports the app as healthy, open SuperPlane at [http://lo
 - **[Integrations Board](https://github.com/orgs/superplanehq/projects/2/views/17)** — View all integration-related work on the SuperPlane Board
 - **[Integration bounties](docs/contributing/bounties.md)** — How to claim, work on, and get paid for bounties via BountyHub; review and dispute process
 - **[Connecting to Third-Party Services during Development](docs/contributing/connecting-to-3rdparty-services-from-development.md)**
+
+
+## Validation Before Opening a Pull Request
+
+Before opening a pull request, run the repository checks from the app container:
+
+```sh
+make test
+make lint
+```
+
+If you changed documentation, review the rendered Markdown and confirm that links resolve. In the pull request description, summarize what changed and list the checks you ran.
